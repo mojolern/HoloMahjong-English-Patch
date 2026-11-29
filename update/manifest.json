@@ -1,43 +1,55 @@
 {
   "schema": 1,
-  "version": "1.6.0",
-  "generated_utc": "2026-11-27T06:58:39.1662242Z",
+  "version": "1.7.0-beta.1",
+  "generated_utc": "2026-11-29T01:26:12.9793442Z",
   "files": [
     {
+      "path": "BepInEx/config/mojolern.holomahjong.autoupdater.cfg",
+      "size": 346,
+      "sha256": "9d016c1aeee67b22afe4ae13e2d3f8f0b0ef5c057e7745083042200ec81297d4",
+      "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/xunity-replacement-beta/update/payload/BepInEx/config/mojolern.holomahjong.autoupdater.cfg"
+    },
+    {
       "path": "BepInEx/patchers/HoloMahjong.AutoUpdater.dll",
-      "size": 21504,
-      "sha256": "ee6f655ddb7dc26887168e7803feb26e14e9c5b727f19d41ee25f78fc39c6ffd",
-      "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/main/update/payload/BepInEx/patchers/HoloMahjong.AutoUpdater.dll"
+      "size": 23552,
+      "sha256": "7cae9b5d43a866f673ebe9199b738d26658649e0da510e149c8481ccc3877788",
+      "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/xunity-replacement-beta/update/payload/BepInEx/patchers/HoloMahjong.AutoUpdater.dll"
     },
     {
       "path": "BepInEx/plugins/HoloMahjongResponsiveUI/HoloMahjong.ResponsiveUI.dll",
       "size": 18944,
       "sha256": "bc998b3adf3e3141634cdd8c8c28fa12fd9365897a1022c0fb595fa11afaf54f",
-      "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/main/update/payload/BepInEx/plugins/HoloMahjongResponsiveUI/HoloMahjong.ResponsiveUI.dll"
+      "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/xunity-replacement-beta/update/payload/BepInEx/plugins/HoloMahjongResponsiveUI/HoloMahjong.ResponsiveUI.dll"
     },
     {
       "path": "BepInEx/plugins/HoloMahjongResponsiveUI/NumberedMahjongTiles-Large.png",
       "size": 583032,
       "sha256": "9ef16cade2cb7bc4a558367e6b5a7fd7f13b8ce951ec8d10b9faec8ed680f3e3",
-      "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/main/update/payload/BepInEx/plugins/HoloMahjongResponsiveUI/NumberedMahjongTiles-Large.png"
+      "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/xunity-replacement-beta/update/payload/BepInEx/plugins/HoloMahjongResponsiveUI/NumberedMahjongTiles-Large.png"
     },
     {
       "path": "BepInEx/plugins/HoloMahjongResponsiveUI/NumberedMahjongTiles-Medium.png",
       "size": 578422,
       "sha256": "4d8a544d8279ca8d2b202640fab328d5f95205a3843df159102b93a25687812a",
-      "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/main/update/payload/BepInEx/plugins/HoloMahjongResponsiveUI/NumberedMahjongTiles-Medium.png"
+      "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/xunity-replacement-beta/update/payload/BepInEx/plugins/HoloMahjongResponsiveUI/NumberedMahjongTiles-Medium.png"
     },
     {
       "path": "BepInEx/plugins/HoloMahjongResponsiveUI/NumberedMahjongTiles.png",
       "size": 573434,
       "sha256": "46c8e210c339c85d4deefaea37a87123cf68c95c725c98a0fa190b60730d3d9b",
-      "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/main/update/payload/BepInEx/plugins/HoloMahjongResponsiveUI/NumberedMahjongTiles.png"
+      "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/xunity-replacement-beta/update/payload/BepInEx/plugins/HoloMahjongResponsiveUI/NumberedMahjongTiles.png"
+    },
+    {
+      "path": "BepInEx/plugins/HoloMahjongTranslation/HoloMahjong.Translation.dll",
+      "size": 10240,
+      "sha256": "c3c63757c5993387df1ded7bb727437d9a38353a1b50c80f3f0c1794e1bc536b",
+      "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/xunity-replacement-beta/update/payload/BepInEx/plugins/HoloMahjongTranslation/HoloMahjong.Translation.dll"
     },
     {
       "path": "BepInEx/Translation/en/Text/HoloMahjongManualTranslations.txt",
       "size": 587449,
       "sha256": "8a4c6d770acac676b4d1e0e80578a7b527b3cabfb6d35363240c27eb2f2991e4",
-      "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/main/update/payload/BepInEx/Translation/en/Text/HoloMahjongManualTranslations.txt"
+      "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/xunity-replacement-beta/update/payload/BepInEx/Translation/en/Text/HoloMahjongManualTranslations.txt"
     }
   ]
 }

@@ -1,12 +1,13 @@
 param(
-    [string]$Version = '1.1.0'
+    [string]$Version = '1.1.0',
+    [string]$Branch = 'main'
 )
 
 $ErrorActionPreference = 'Stop'
 $repoRoot = Split-Path -Parent $PSScriptRoot
 $payloadRoot = Join-Path $repoRoot 'update\payload'
 $manifestPath = Join-Path $repoRoot 'update\manifest.json'
-$baseUrl = 'https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/main/update/payload'
+$baseUrl = "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/$Branch/update/payload"
 
 $files = Get-ChildItem -LiteralPath $payloadRoot -Recurse -File | Sort-Object FullName | ForEach-Object {
     $relative = $_.FullName.Substring($payloadRoot.Length + 1).Replace('\', '/')
