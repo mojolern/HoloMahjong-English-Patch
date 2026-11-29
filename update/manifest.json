@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "1.7.0-beta.1",
-  "generated_utc": "2026-11-29T01:26:12.9793442Z",
+  "generated_utc": "2026-11-29T01:27:21.3633869Z",
   "files": [
     {
       "path": "BepInEx/config/mojolern.holomahjong.autoupdater.cfg",
@@ -12,7 +12,7 @@
     {
       "path": "BepInEx/patchers/HoloMahjong.AutoUpdater.dll",
       "size": 23552,
-      "sha256": "7cae9b5d43a866f673ebe9199b738d26658649e0da510e149c8481ccc3877788",
+      "sha256": "ed3c0771786757c75856482d5f045edc20470f917b40abe18a9a1cf0c6a0aa12",
       "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/xunity-replacement-beta/update/payload/BepInEx/patchers/HoloMahjong.AutoUpdater.dll"
     },
     {
