@@ -3468,7 +3468,7 @@ Vlog用の動画はもちろん、\nお土産品紹介とか、現地の人へ�
 これからもずっと、団長のそばにいて\n一緒に美味しいご飯を食べたり、お話したりしてほしいな！=I hope you'll always stay by Leader's side,\nsharing delicious meals and talking together!
 団長はこれからも君のこと、大大大好きだよ！=Leader will always love you so, so, so much!
 ……おーい。=...Hellooo.
-\nおーい、団長の可愛いサポーターくーん？=\nHellooo, Leader's adorable supporter-kun?
+\nおーい、団長の可愛いサポーターくーん？=\nHellooo, my adorable supporter?
 ふふ、ぐっすり寝てる。=Hehe, you're fast asleep.
 \n普段はしゃんとしてるのに、寝顔はふにゃ～ってなってるね～。=\nYou're normally so composed, but your sleeping face is all soft and relaxed.
 この期間、団長のサポートのために、\nずっと頑張ってくれてたもんね……。=You've worked so hard this whole time\nto support Leader...
@@ -4432,8 +4432,8 @@ FPSのおかげかな。詰め方とか強ポジとか、\nやってるうちに
 覚えてる？　<interval\=0.3>ラミィの家で晩酌してたら、\n２人とも眠くなって、寝ちゃったみたいでさ～。=Remember? <interval\=0.3>We were having drinks at Lamy's place,\nthen we both got sleepy and must've dozed off.
 先に目ぇ覚めたから、君が起きるの待ってたんだ。<interval\=0.5>\nちなみにラミィは、迎え酒してま～す♪=Lamy woke up first, so she waited for you.<interval\=0.5>\nAnd in case you're wondering, she's having a little hair of the dog♪
 ひと眠りしたら、復活したの！=That nap brought Lamy right back to life!
-\nなんたってラミィは顔が肝臓ですのでねぇ。=\nAfter all, Lamy's liver has a face of its own!
-それに……君の寝顔を<ruby\=さかな>肴</ruby>に飲むと、\n普段よりもとっても美味しく感じるの♪=Besides... drinking with your sleeping face as my <ruby\=さかな>snack</ruby>\nmade it taste even better than usual♪
+\nなんたってラミィは顔が肝臓ですのでねぇ。=\nAfter all, they don't call Lamy ‘Liver-Face’ for nothing!
+それに……君の寝顔を<ruby\=さかな>肴</ruby>に飲むと、\n普段よりもとっても美味しく感じるの♪=Besides... having your sleeping face as the <ruby\=さかな>perfect accompaniment</ruby>\nmade my drink taste even better than usual♪
 もうしばらく眺めててもよかったな～。<interval\=0.5>\nなんてね、ふふっ。=Lamy could've watched you a while longer.<interval\=0.5>\nJust kidding. Hehe.
 やっぱり、お喋りしながらのほうが、\nラミィは好きだなぁ。=But Lamy really does prefer\ndrinking while we talk.
 ほらほら、新しいのも開けちゃったし、\nラミィを１人にしないで～？=Come on, Lamy already opened another bottle.\nDon't leave her drinking alone, okay?
@@ -5419,7 +5419,7 @@ FPSのおかげかな。詰め方とか強ポジとか、\nやってるうちに
 うふふ。じゃ～あ～、もっとこっちに\n近寄ってきてくれなきゃだーめ。=Ufufu. Then you'll have to\ncome much closer to me.
 それから……=And then...
 ２人で楽しいこと、\nい～っぱいしようねえ♡=the two of us can do\nall kinds of fun things together♡
-あなたの役目は、『牌源郷』にやって来た\nholoX総帥、ラプラス・ダークネスのサポート。=Your role is to support La+ Darknesss,\nthe leader of holoX, who has come to Haigenkyo.
+あなたの役目は、『牌源郷』にやって来た\nholoX総帥、ラプラス・ダークネスのサポート。=Your role is to support La+ Darknesss,\nthe Founder of holoX, who has come to Haigenkyo.
 ライバルがひしめき合う中、世界征服を狙う彼女は\nホロライブ最強の雀士になれるのか！？=With formidable rivals all around her, can this would-be world conqueror\nbecome hololive's strongest mahjong player?!
 おい聞いたか！　麻雀大会の話！=Hey, did you hear about the mahjong tournament?!
 \n優勝者はどんな願いでも叶えてもらえるらしいぞ！=\nApparently, the winner gets any wish granted!
@@ -5872,7 +5872,7 @@ FPSのおかげかな。詰め方とか強ポジとか、\nやってるうちに
 ははっ、照れんなって！=Haha! Don't be shy!
 ほらポチっとスイッチ入れると……=Now, press this little switch...
 \nじゃじゃん！　パソコンに、とうじょ～！！=\nTa-da! She appears on the computer!!
-こんこよー！　<interval\=0.5>麻雀を極めた最強のずのー！<interval\=0.5>\n『AIこより麻雀エディション』です！=Konkoyo! <interval\=0.5>The ultimate brains who has mastered mahjong!<interval\=0.5>\nI'm AI Koyori: Mahjong Edition!
+こんこよー！　<interval\=0.5>麻雀を極めた最強のずのー！<interval\=0.5>\n『AIこより麻雀エディション』です！=Konkoyo! <interval\=0.5>The ultimate brain—and master of mahjong!<interval\=0.5>\nI'm AI Koyori: Mahjong Edition!
 うおーっ！？　画面の中のこよりが喋ったっ！=Whoa?! The Koyori on the screen talked!
 \nこれはもしかして……AIか！？=\nIs this... an AI?!
 そう！　ラプちゃん、ご名答～っ♪=That's right! Good guess, Lap-chan♪
@@ -6045,7 +6045,7 @@ FPSのおかげかな。詰め方とか強ポジとか、\nやってるうちに
 \nついに、かざまの出番が来たでござる！=\nAt last, Kazama's time has come!
 それで……指令ってなあに？=So... what's the mission?
 ああ……=Right...
-近々行われる『ホロライブ大大大麻雀大会』で優勝し、=Win the upcoming hololive Grand Grand Grand Mahjong Tournament,
+近々行われる『ホロライブ大大大麻雀大会』で優勝し、=Win the upcoming hololive Super-Duper Mahjong Tournament,
 \n牌源郷に願いを叶えてもらうんだ！=\nand have Haigenkyo grant our wish!
 この大会で勝利をすると、=Apparently, if you win this tournament,
 牌源郷という世界の力が作用し、\nなんでも１つ、願いを叶えてもらえるらしい！=the power of Haigenkyo will grant you\nany one wish you desire!
