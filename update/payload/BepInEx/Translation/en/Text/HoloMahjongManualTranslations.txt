@@ -934,7 +934,6 @@ theドラボーナス=The Dora Bonus
 ふふ、ぐっすり寝てる。\n普段はしゃんとしてるのに、寝顔はふにゃ～ってなってるね～。=Hehe, sound asleep. You're usually so composed, but your sleeping face is all soft and relaxed.
 うーん、起こすのかわいそうだけど、\nもっとちゃんとした場所で寝てほしいな……。=I feel bad waking you, but you should sleep somewhere more comfortable...
 よし、心を鬼にして起こさないと……！\n白銀聖騎士団団長として、やるぞ～っ！=All right, I have to steel myself and wake you up! As Leader of the Shirogane Holy Knights, I can do this!
-お～い！　お、き、て～……！\n起きないと、 =Hellooo! Wake... up...! If you don't, 
 あっ、起きた！　よかった～♪\nふふっ、驚いた顔も可愛いなぁ～。=Oh, you're awake! Thank goodness♪ Hehe, even your surprised face is cute.
 ほら、そんなところじゃよく眠れないよ。\n体の疲れが取れないと思うし。=You can't sleep properly in a place like that. You won't get enough rest.
 ほらほら、遠慮しないの～！\nこっちこっち～！　連れて行ってあげる！=Come on, don't be shy! Over here—I'll take you with me!
@@ -8099,3 +8098,388 @@ FLOW GLOWのみんなを労いたかったんだ。=I wanted to reward everyone 
 そのうち、メイク講座開いたろかな♪<interval\=0.5>\nもちろんキミも参加してよー？=Maybe Vivi will hold a makeup class someday♪<interval\=0.5>\nYou'll join in too, of course, right?
 キミのこと、世界一のオシャレさんにしたるから、\n覚悟しといてな～♪=Vivi will turn you into the most stylish person in the world,\nso you'd better be ready♪
 # --- END REVIEWED STORY TRANSLATIONS ---
+
+# --- BEGIN REVIEWED RUNTIME STORY COMPOSITES ---
+# 11016-0001
+ん～っ、今日も平和だね。\n天気も良くて、まったりするにはぴったりだよ。=Mmm, another peaceful day.\nThe weather is lovely—perfect for relaxing.
+# 11016-0001
+うんうん♪\nなんだかいつも以上にごはんも美味しく食べれそう！=Mm-hmm♪\nI feel like food will taste even better than usual today!
+# 11016-0001
+いや、ノエルはいつもじゃん！\n……あれ？　この声は……。=Noel, that's every day for you!\n...Huh? That voice...
+# 11016-0001
+おっすー！\n２人ともヒマしてる？　してそ～じゃないの～？=Hey!\nAre you two free? You sure look free to me!
+# 11016-0001
+おつぺこ～……って、\nな～んだ、いつものメンツじゃん。=Otsupeko~... Oh.\nIt's just the usual crowd.
+# 11016-0001
+ね！　……ところで、マリンが持ってるそれ、何？=Yeah! ...By the way, Marine, what's that you're holding?
+# 11016-0001
+そうそう！　アンタたち、このチラシもう見た！？=Right! Have you guys seen this flyer yet?!
+# 11016-0001
+『ホロライブ大大大麻雀大会』……？\nああ、今度やるって噂の？=The hololive Super-Duper Mahjong Tournament...?\nOh, the one people say is coming up?
+# 11016-0001
+コレがさ、ただの麻雀大会じゃないんだワ。\n優勝者は、何でも１つ願いを叶えてもらえるってぇ話！=And this isn't just any mahjong tournament.\nThe winner gets any one wish granted!
+# 11016-0001
+船長はぁ～、お肌ピチピチにしてもらって、\n世界中のお宝をもらって、それからそれから～！=Captain's gonna ask for perfectly youthful skin,\nevery treasure in the world, and then, and then~!
+# 11016-0001
+１つじゃないんかい！！\nぺこらもこんな強欲なの！？=That's more than one!!\nPekora, are you this greedy too?!
+# 11016-0001
+クーックック！　ぺこーらの欲望は、\n留まるところを知らないからねぇ！=Keh-heh-heh! Pekora's desires\nknow no bounds!
+# 11016-0001
+やばいわコイツら！　目がギラギラしてる！\nノ、ノエルも出場するの？=These two are scary! Look at that greed in their eyes!\nN-Noel, are you entering too?
+# 11016-0001
+当然っ♪　大量の牛丼をお願いして、\n牛丼カーニバル開いちゃおうかな～っ！=Of course♪ I'll wish for mountains of gyudon\nand throw a gyudon carnival!
+# 11016-0001
+そんでそんで？\nフレアはどんな願いにするわけよー？=Well, well?\nWhat are you going to wish for, Flare?
+# 11016-0001
+そこ、何を想像してる？\nそういう変な願いじゃないってば。=Hey, what are you imagining?\nIt's nothing weird like that.
+# 11016-0001
+私は、願いよりも、みんなとたくさん遊びたいなって。\nホロメンみんなが集まる機会って珍しいじゃん？=More than any wish, I just want to spend lots of time with everyone.\nIt's rare to have so many holomems together, right?
+# 11016-0001
+たしかに！　そういう意味でも\nこの大会楽しみだよねー。=True! That's another reason\nto look forward to the tournament.
+# 11016-0001
+そう！　でもさ、麻雀はフブちゃんみたいなガチ勢がいるでしょ？\n私は大して上手くないし、優勝はさすがに難しそうだよ。=Exactly! But there are serious players like Fubu-chan, right?\nI'm not that good, so winning seems out of reach.
+# 11016-0001
+だからさ、私は勝ち負けより、みんなで楽しく遊ぶ、\nエンジョイ勢ってことで参加しよっかな！=So rather than worrying about winning or losing,\nI think I'll enter as a casual player and have fun with everyone!
+# 11016-0001
+みんなとも、ライバルみたいに、ぶつかり合うんじゃなくて、\nいつも通りに楽しく戦えると嬉しい！=I don't want to clash with everyone like we're bitter rivals.\nI'd be happy if we could compete and have fun like always!
+# 11016-0001
+なるほど～。フレアらしいね！\n私もそれくらいの気持ちで挑もうかな～。=I see. That's so like you, Flare!\nMaybe I should approach it that way too.
+# 11016-0001
+いーんじゃない？　船長は本気で行きますけど♪\nってことで、フレアとノエルさぁ、練習付き合ってくんない？=Sounds good! Captain's playing to win, though♪\nSo, Flare, Noel—wanna practice with me?
+# 11016-0001
+もちろん！　良かったら打ち方とか、\n私もいろいろ教えてほしいな～！=Of course! And if you don't mind,\nI'd love you to teach me a few things too!
+# 11016-0002
+えっへへ～、ありがとう！\nみんなの打ち方見てたら、だんだんわかってきたよ。=Ehehe, thanks!\nWatching how everyone plays is helping it all click.
+# 11016-0002
+たしかに今回はいい感じだね。\nツキが向いてきてるみたい♪=Yeah, this round's going pretty well.\nLooks like luck is finally on my side♪
+# 11016-0002
+２人ともやるじゃん！\n船長も負けてらんないな～。=You two are really bringing it!\nYour Captain can't afford to fall behind!
+# 11016-0002
+自分の弱点も見えてきたわ～。\nたぶんだけど……フレアが相手してくれてるおかげかも？=I'm starting to see where my weaknesses are, too.\nMaybe... it's thanks to playing against Flare?
+# 11016-0002
+それ、わかる！　今回も作戦通り～、って打ってたらさ。\n意外なところでロンされたりして油断できないんだよ！=I totally get that! Just when I think everything's going according to plan,\nshe'll ron me out of nowhere! You can never let your guard down!
+# 11016-0002
+試合中って緊張してピリピリしがちで……。\nでもフレアがいると、雰囲気が明るくなるんだよね！=Matches can get tense and put everyone on edge...\nBut when Flare's around, she brightens the whole mood!
+# 11016-0002
+それな♪　あとさ、自分でも気づいてない癖とか\n教えてくれたりするし！=Exactly♪ And she'll even point out little habits\nyou never noticed yourself!
+# 11016-0002
+とにかく人のことをよく見てるんだよな～、フレアは。\nだから狙ってる牌も読まれるんかな……？=Flare really pays attention to people.\nMaybe that's how she can tell which tiles we're after...?
+# 11016-0002
+たっのも～！\n練習付き合ってくれる人、いませんか〜！=Hellooo! Anyone home?\nWho's up for some practice with us?
+# 11016-0002
+おかゆ先輩！　奏！\nもうそろそろ一局終わるところだよ。=Okayu-senpai! Kanade!\nWe're just about to finish this hand.
+# 11016-0002
+ところで～。ちらっと聞こえたんだけど……\nフレアと打ったら上手くなれるって本当？=By the way... I couldn't help overhearing.\nIs it true that playing with Flare makes you better?
+# 11016-0002
+いやいや。フレアは対戦相手でも\n褒めてくれる雀士の鏡ですっ！=No, really! Flare praises you even when she's your opponent.\nShe's a shining example for every mahjong player!
+# 11016-0002
+真剣勝負の最中でも、心を落ち着かせてくれる……。\nそう、まるで止まり木みたいな存在！=Even in the middle of a serious match, she puts everyone at ease...\nShe's like a cozy little perch!
+# 11016-0002
+止まり木……？　私が？=A perch...? Me?
+# 11016-0002
+勝負に本気なのはいいことだけど、楽しむのも大事！\nって、フレアを見てると思い出すわ～。=Taking the competition seriously is great, but having fun matters too!\nWatching Flare always reminds me of that.
+# 11016-0002
+ピリピリしてるとそういうの忘れちゃうからね～。\nまさに止まり木！　いい例えじゃん♪=It's easy to forget that when everyone gets all tense.\nShe really is a perch! That's the perfect way to put it♪
+# 11016-0002
+そんな期待されても困るよ～。\nまぁ、悪い気はしないけど……♪=Don't put that much pressure on me!\nThough... I can't say I mind♪
+# 11016-0003
+ついにこの日が来たね、フレア！\nお互いに練習の成果、発揮しようね！=The big day is finally here, Flare!\nLet's both show everyone how much our practice paid off!
+# 11016-0003
+ここからはライバル、ってことにはなる……でも。\n私の気持ちは変わらないよ。最後まで楽しく戦おう！=Technically, we're rivals from here on out... But that doesn't change how I feel.\nLet's have fun competing right to the very end!
+# 11016-0003
+ま、まさか私が、優勝しちゃうなんて～！？\nエンジョイ勢のはずが～！！=I-I can't believe I actually won?!\nI was supposed to be playing just for fun!!
+# 11016-0003
+それはありそう！　あと、決勝戦でも\n本当にいつも通りって感じだったのがすごかったわ。=I could see that! And even in the final,\nit was amazing how you stayed completely true to yourself.
+# 11016-0003
+たしかに……船長さ、内心緊張でヤバかったんだよね～。\n平常心で戦えるのも才能ってわけか……。=Seriously... Captain was a nervous wreck on the inside.\nI guess staying calm under pressure is a talent all its own...
+# 11016-0003
+で！　見事願い事の権利を手に入れたフレアちゃんはさぁ、\n一体全体どんなことを願っちゃうのかしらぁ！？=So! Now that Flare-chan has won herself one glorious wish,\nwhat in the world could she possibly ask fooor?!
+# 11016-0003
+すごい圧をかけてくる……！　そう言われても、\n願い事なんて全然考えてなかったんだって。=That's a lot of pressure...! Even if you ask me like that,\nI honestly hadn't thought of a wish at all.
+# 11016-0003
+ね、ね～どうしよう～……？\n誰かお願い事、一緒に考えてくれないかな～……？=H-Hey, what should I do...?\nCould someone help me come up with a wish...?
+# 11016-0003
+なんだァ？　急に可愛く媚びやがるぜェ。\nあんまり悩むと、もらっちまうぞ？=What's this? Suddenly trying to win us over by acting all cute?\nKeep hesitating and I might just take that wish off your hands.
+# 11016-0003
+うーん……<interval\=0.5>うーん……あっ！\nじゃあさ、こういうのはどうかな？=Hmm...<interval\=0.5> Hmm... Oh!\nHow about this?
+# 11016-0003
+私のお願いは…<interval\=0.5>…\nみんなで大打ち上げ会がしたい！=My wish is...<interval\=0.5>\nI want to throw a huge after-party for everyone!
+# 11016-0003
+だから、最後の最後まで……\n楽しい思い出、もっと作って行こう！=So, right to the very end...\nlet's make even more wonderful memories together!
+# 11016-0010
+今日、来てもらったのは、\nキミに日頃の感謝を伝えたかったからなの……。 =I asked you to come today\nbecause I wanted to tell you how grateful I am for everything... 
+# 11016-0010
+あのね。私はいつも、キミの力になれたら、止まり木になれたら、\nなんて思ってるんだけど。 =You know, I'm always hoping I can be there for you—\nthat I can be your safe place to rest. 
+# 11016-0010
+むしろキミに、元気や一歩先に進む力を与えてもらってる！\nって、すごく思うんだ。 =But honestly, you're the one who gives me the energy\nand courage to keep moving forward! That's how I really feel. 
+# 11016-0010
+……どんな時も、私のことを信じて、支えて、見守ってくれて、\n本当にありがとう。 =...Thank you for always believing in me, supporting me,\nand watching over me, no matter what. 
+# 11016-0010
+私はこれからもずっと、キミのそばにいるからさ。\nキミも、私のこと大好きでいてほしいな？ =I'll always be right here by your side.\nSo... I hope you'll keep loving me too, okay? 
+# 11016-0010
+ふふ、約束だよ♪ =Hehe, that's a promise♪ 
+# 11016-0101
+ただいま～っ！\nねえねえ、さっきの試合どうだった？=I'm baaack!\nHey, hey—what did you think of that match?
+# 11016-0101
+……良かった？　えへへ、褒めてくれてありがとう！=...You liked it? Ehehe, thanks for the compliment!
+# 11016-0101
+私の勇姿、ちゃんと見ててくれたんだね。\nすごかったでしょ、後半の追い上げ！=You really were watching me out there.\nThat comeback in the second half was pretty amazing, right?
+# 11016-0101
+ね、ところでさ。\n前に話したこと、覚えてくれてる？=Hey, by the way...\nDo you remember what we talked about before?
+# 11016-0101
+ほら、私との約束！　忘れてなんてないよね？=You know, our promise! You haven't forgotten, have you?
+# 11016-0101
+ふふっ、よろしい！　私が勝ったらお祝いに、\n遊園地へ遊びに行くって約束だったもんね♪=Hehe, good answer! We promised that if I won,\nwe'd celebrate with a trip to the amusement park♪
+# 11016-0101
+それじゃあ決まり！　遊園地、行っちゃおう！\n２人きりのお祝い、思い切り楽しもうね♪=Then it's settled! Let's go to the amusement park!\nLet's make the most of our celebration, just the two of us♪
+# 11017-0001
+えへへ、ありがとフレア～。\n……あれ？　ね、あの張り紙……なんだろ？=Ehehe, thanks, Flare~.\n...Huh? Hey, what's that poster about?
+# 11017-0001
+知ってる？　この大会で優勝したら、\nなんでも１つお願い事を叶えてもらえるらしいよ？=Did you know? Apparently, if you win this tournament,\nyou can have any one wish granted.
+# 11017-0001
+お願い事を……なんでも……！？\nそれって、本当になんでもいいの！？=Any wish... Anything...?!\nYou mean absolutely anything?!
+# 11017-0001
+うん！　牌源郷の力で、どんなお願いでも実現できるみたい！=Yep! Apparently, Haigenkyo's power can make any wish come true!
+# 11017-0001
+わあぁぁぁ……！\nなんでも……なんでもかぁ！　悩むなぁ～！=Waaah...!\nAnything... Anything at all! That's a tough choice!
+# 11017-0001
+そうだな～！　手始めに牛丼特盛食べ放題！\nお願いしちゃおっかな～♪=Let's see! For starters, all-you-can-eat extra-large gyudon!\nMaybe I'll wish for that♪
+# 11017-0001
+さっきのランチ、牛丼だったよね！？\nてか手始めにって、１つだけなんだってば！=Didn't you just have gyudon for lunch?!\nAnd what do you mean, “for starters”? You only get one wish!
+# 11017-0001
+牛丼は何杯あってもいいですからね～♡\n……なーんて冗談！=You can never have too many bowls of gyudon♡\n...Just kidding!
+# 11017-0001
+冗談かいっ！　ノエルならあり得ると思った～……。\nそれで、本当は？=You were kidding?! With you, Noel, I thought you meant it...\nSo what do you really want?
+# 11017-0001
+ぐぅぅっ、それすごくいい！！\nやっぱりそっちにしようかな！？=Ghh... That sounds wonderful!!\nMaybe I should wish for that instead?!
+# 11017-0001
+あはははっ♪　うそうそ♪\nスバちゃんはみんなのアイドルだからね～。=Ahahaha♪ I'm kidding♪\nSuba-chan is everyone's idol, after all.
+# 11017-0001
+でさ、せっかくなら優勝を狙いたいよね！\nただ賞品のために戦うだけじゃなくってさ。=Anyway, if I'm entering, I want to aim for the championship!\nAnd not just fight for the prize.
+# 11017-0001
+それで……ね。フレアにお願いがあるの！\n団長の練習に付き合ってくれないかな！？=So... Flare, I have a favor to ask!\nWould you help Leader practice?!
+# 11017-0001
+えっ、私？　多少は教えられるけど……\nノエルはむしろ、私でいいの？=Me? I can teach you a few things, but...\nare you sure you want me, Noel?
+# 11017-0001
+うん……ほかでもない、フレアだからこそだよ！=Yeah... It has to be you, Flare!
+# 11017-0001
+きっと、団長のこと、フレアはよく知ってるよね？\n団長らしい戦い方、一緒に探してほしいの！=You know Leader better than anyone, right?\nI want you to help me find a playstyle that feels like Leader!
+# 11017-0001
+ほほーう、そこまで言うなら……！\nほかでもないノエルのために、一肌脱ぎますか！=Oho, if you put it that way...!\nFor my one and only Noel, I'll gladly lend a hand!
+# 11017-0001
+わ～っ、ごめんごめんっ！\nそれじゃあ気を取り直して……練習しよう！=Wah! Sorry, sorry!\nOkay, let's regroup... and start practicing!
+# 11017-0002
+あっ！　ここ……さっき覚えた戦法が使える！\n今だっ、えーい！=Ah! I can use that strategy I just learned right here!\nNow! Take this!
+# 11017-0002
+さっすがノエルー！\nみるみるうちに上手くなっていくね！=That's our Noel!\nYou're improving right before my eyes!
+# 11017-0002
+えへへ、フレアが練習に付き合ってくれたおかげ！\n戦績もちょっとずつだけど上がってきたよ～♪=Ehehe, it's all thanks to you practicing with me, Flare!\nMy record's slowly improving too♪
+# 11017-0002
+ただ、なんていうか～……。=But... how should I put it...?
+# 11017-0002
+んー……団長ね、せっかく大会に出るなら、\n応援してくれるみんなに、喜んでもらいたいんだ。=Hmm... If Leader's entering the tournament,\nI want everyone cheering for me to enjoy it too.
+# 11017-0002
+そのためにも、団長を応援する意味がある、\nそんな勝負がしたい、って思ってるの。=I want to play in a way that makes everyone feel\nthat cheering for Leader was worthwhile.
+# 11017-0002
+もっと団長らしく戦えたらな～……って、\n思ってるんだけどね……。=I've been thinking... I wish I could play\nin a way that feels more like Leader.
+# 11017-0002
+改めて、『白銀ノエルらしさってなんだろう？』って考えてみると\nちょっぴり難しくって。=But when I stop and ask, “What makes Shirogane Noel herself?”\nit's a little hard to answer.
+# 11017-0002
+え……？　か、簡単かなぁ？=H-Huh...? Is it really that simple?
+# 11017-0002
+例えば、優しいとことか、見てて癒されるところとか……。\n外から見てるから気づくのかもだけど。=For example, you're kind, and watching you puts people at ease...\nMaybe it's easier to notice from the outside.
+# 11017-0002
+いつもノエルが、ホロメンやファンのみんなから\n言ってもらえてることを思い出せばいいんじゃない？=Think about what the holomems and your fans\nare always telling you about yourself.
+# 11017-0002
+なるほどね……！　ありがとう、参考になる！=I see...! Thanks, that gives me something to work with!
+# 11017-0002
+そうだフレア、大事なことを忘れてたよ。\n団長と言えば……そう！　筋肉でしょ！=Oh, Flare! We forgot something important.\nWhen you think of Leader... that's right! Muscles!
+# 11017-0002
+きんにく。……筋肉！？\nどうやって麻雀に活かすのそれは！？=Muscles. ...Wait, muscles?!\nHow are you supposed to use those in mahjong?!
+# 11017-0002
+え～？　相手がどんな複雑な戦法を使っても、\nこの筋肉で押し通すんだよ！　マッスル！=No matter how complex their strategy is,\nI'll muscle right through it! Muscle!
+# 11017-0002
+あれ？　私の知らない麻雀やってる？\nパワーでどうにかなるものじゃないぞ！=Wait, are you playing some version of mahjong I've never heard of?\nYou can't solve mahjong with brute force!
+# 11017-0002
+まあでも、そういうとこも\nノエルらしいとこだよね！=But even that side of you\nis so very Noel!
+# 11017-0002
+え？　なになに！？\nどういうこと？=Huh? What, what?!\nWhat do you mean?
+# 11017-0002
+ちょっと天然っていうのかなー。\n独特な感性を持ってるところとか！=I guess you're a little spacey.\nYou have your own wonderfully unique way of seeing things!
+# 11017-0002
+えへへ～、そうなんだ～♪\nありがとう！　参考にしてみる！=Ehehe, really?♪\nThanks! I'll keep that in mind!
+# 11017-0002
+どういたしまして。\nちょっと悩みは晴れたかな？=You're welcome.\nFeeling a little less troubled now?
+# 11017-0002
+うん！　ずっと迷ってたところから、やっと抜け出せたかも！=Yeah! I think I finally found my way out of that rut!
+# 11017-0002
+ふふっ、良かった。\nそれじゃ、もうちょっと対局してみる？=Hehe, I'm glad.\nWant to play a few more rounds?
+# 11017-0002
+うん！　やるやる～！\nよーし、団長の戦い方、見つけるぞ～！=Yeah! Absolutely!\nAll right! I'll figure out Leader's own style of play!
+# 11017-0003
+『ホロライブ大大大麻雀大会』、優勝に輝いたのは……ノエちゃん、本当におめでとう～！\n優勝しちゃうなんてさすがだよ～！=And the winner of the hololive Super-Duper Mahjong Tournament is... Noe-chan! Congratulations!\nI knew you could win it all!
+# 11017-0003
+ありがと、フブちゃーん！\nえへへっ、みんなも応援ありがとうだよ～！=Thank you, Fubu-chan!\nEhehe, and thank you to everyone who cheered me on!
+# 11017-0003
+もちろん！　団長が勝てた理由、それは！\nフレアが編み出してくれた脳筋戦法のおかげです！=Of course! There's one reason Leader won!\nIt's all thanks to the muscle-brain strategy Flare came up with!
+# 11017-0003
+何それ！？　言ってない言ってない！\nお客さん信じちゃうでしょ～っ！=What?! I never said anything like that!\nThe audience is going to believe you!
+# 11017-0003
+えへへ……でも、フレアのおかげなのは本当！\n団長を見守ってくれて、応援してくれてありがとう！=Ehehe... But it really is thanks to you, Flare!\nThank you for watching over Leader and cheering her on!
+# 11017-0003
+なにそれ！？　まぁ嬉しいけど、何をお願いするか悩むな～。=What?! Well, I'm flattered, but now I'm not sure what to wish for~.
+# 11017-0003
+スバル先輩とのイチャイチャ？\nそれとも、牛丼特盛食べ放題……？=Some lovey-dovey time with Subaru-senpai?\nOr all-you-can-eat extra-large gyudon...?
+# 11017-0003
+ふふっ、団長の願いはもう、バッチリ決まってまーす！=Hehe, Leader already knows exactly what she's wishing for!
+# 11017-0003
+フレアが今言った、牛丼食べ放題がいいです！\nでも……団長だけじゃなく、みんなで、ね！=I want the all-you-can-eat gyudon Flare just mentioned!\nBut... not just for Leader—for everyone!
+# 11017-0003
+うん！　いっぱい助けてくれたフレアだけじゃなくて、\nほかのホロメンや、観客のみんなも一緒だよ！=Yeah! Not just Flare, who helped me so much,\nbut all the other holomems and everyone in the audience too!
+# 11017-0003
+全員で作り上げた大会なんだから、\n打ち上げも全員でやらないと！　そうでしょ？=We all made this tournament happen,\nso we all have to celebrate together! Right?
+# 11017-0003
+というわけで！　これからみんなで、\nとびきり楽しい牛丼パーティー……しよ？=So! Let's all have the most amazing\ngyudon party right now... okay?
+# 11017-0003
+うんうん！　おかわりもし放題だよ！\n目標は１人10杯からだね！=Mm-hmm! Unlimited refills too!\nEveryone's goal starts at ten bowls!
+# 11017-0003
+じゅっ……ノ、ノエル？\nそれはさすがに……。=T-Ten...? N-Noel?\nThat's a little much...
+# 11017-0003
+団長は、20杯を目指しちゃおうかな？\nみんな、パーティー楽しみだねー！！=Maybe Leader will aim for twenty bowls!\nEveryone, aren't you excited for the party?!
+# 11017-0003
+待ってノエル！　本気か！？　本気なのか！？\nノエル～～～～っ！！=Wait, Noel! Are you serious?! You really mean it?!\nNoeeel!!
+# 11017-0010
+あ、来たー！　おつまっする～♪ =Oh, you're here! Otsumassuru~♪
+# 11017-0010
+突然呼ばれてびっくりしたよね、ごめんね。\nでもどーーしても、伝えたいことがあったの！ =Sorry for calling you out of nowhere. That must've surprised you.\nBut there was something I absolutely had to tell you!
+# 11017-0010
+それはね……いつも団長にやる気と元気と、幸せをくれる\n君への感謝の気持ちです！=It's how grateful I am to you for always giving Leader\nmotivation, energy, and so much happiness!
+# 11017-0010
+こういうのって、改めて言うとちょっと照れるけど……\nでも、とっても大事なことかなって！ =Saying it properly is a little embarrassing...\nbut I think it's very important!
+# 11017-0010
+本当なら、団長が君に幸せをあげなきゃなのに、\n君の優しい笑顔やあったかい言葉に、 =Leader is supposed to be the one making you happy,\nbut your gentle smile and warm words...
+# 11017-0010
+これからもずっと、団長のそばにいて\n一緒に美味しいご飯を食べたり、お話したりしてほしいな！ =I hope you'll always stay by Leader's side,\nsharing delicious meals and talking together!
+# 11017-0101
+お～い！　<speed\=0.3>お</speed>、<speed\=0.3>き</speed>、<speed\=0.3>て</speed>～……！\n起きないと、 =Heeey! <speed\=0.3>W</speed>-<speed\=0.3>A</speed>-<speed\=0.3>K</speed>-<speed\=0.3>E</speed> up...!\nIf you don't wake up, 
+# 11017-0101
+お～い！　お、き、て～……！\n起きないと、 =Heeey! W-A-K-E up...!\nIf you don't wake up, 
+# 11018-0001
+ねえねえねえっ！　みんな、聞いた！？\nビッグニュースが来ましたよ～っ！=Hey, hey, hey! Everyone, did you hear?!\nCaptain's got some huge news!
+# 11018-0001
+うわっ、びっくりしたぁ！\nせめてもうちょっとゆっくり入りなよ！=Whoa! You scared me!\nCould you at least come in a little less dramatically?!
+# 11018-0001
+ビッグニュースってあれでしょ、\n麻雀大会のことでしょー？=This huge news is about\nthe mahjong tournament, right?
+# 11018-0001
+そうそう！　優勝したら願い事が叶う、あの大会！=Exactly! The tournament where the winner gets a wish granted!
+# 11018-0001
+もちろん参加するに決まってるよね！\n海賊なら、お宝を狙うのが筋ってもんでしょ～♪=Of course Captain's entering!\nA pirate simply has to set her sights on treasure♪
+# 11018-0001
+アンタは海賊のコスプレしてるだけでしょーが。\n『SSS』の称号はぺこーらにこそ相応しいね！=You're just cosplaying as a pirate!\nPekora's the one who deserves the title of "SSS"!
+# 11018-0001
+は？　船長に勝てると思わないでくれますぅー？\nマリンのほうが確実に強いから！=Huh? You seriously think you can beat Captain?\nMarine is obviously stronger!
+# 11018-0001
+はぁ！？　上等じゃねーか！\n表に出な！　ぺこーらの強さ、思い知らせてやる！=Hah?! You wanna go?!\nTake it outside! I'll show you just how strong Pekora is!
+# 11018-0001
+つ、疲れた……。\n今の体力で麻雀の勉強したほうが有意義だね……。=I-I'm exhausted...\nWe would've been better off using that energy to study mahjong...
+# 11018-0001
+２人とも落ち着いた？　喉渇いたでしょ。\nお茶いれたからここに置いとくね。=You two calm now? You must be thirsty.\nI made some tea, so I'll leave it right here.
+# 11018-0001
+あ、それ聞いちゃう？　めっちゃあるよ？\nかなり候補が多くてさ～、さすがに全部は無理かな～。=Oh, you wanna know? Captain has tons of ideas!\nThere are so many, even I probably can't ask for all of them.
+# 11018-0001
+そんなにあるんだ？\nぺこーらも２つ３つはすぐ浮かんできたけど。=You have that many?\nPekora came up with two or three right away, but...
+# 11018-0001
+それだけ？　いやいやもっとあるでしょ！=That's all? Come on, you've gotta have more than that!
+# 11018-0001
+例えば、お肌ピチピチにしたいでしょ？\nぬいぐるみもいっぱい増やしたいでしょ？=For starters, who wouldn't want perfectly youthful skin?\nAnd a whole lot more plushies?
+# 11018-0001
+新曲もいっぱい出したいし～、\nあとダンスも上手くなりたい！=I wanna release tons of new songs,\nand get better at dancing too!
+# 11018-0001
+冗談冗談♪　ま、最後に勝つのはぺこーらだけどね。\nせいぜい頑張ってくれたまえ～！=Kidding, kidding♪ Though Pekora's still the one who's gonna win.\nDo try your best out there!
+# 11018-0001
+ふふふ……ありがと。ぺこらが本番で\nぺしょぺしょに泣いちゃうとこ見るのが楽しみだわ～♪=Hehehe... Thanks. I can't wait to see Pekora\ncrying her little eyes out in the tournament♪
+# 11018-0002
+はぁぁぁぁぁ…………疲れたああぁぁぁ…………。=Haaaaah... I'm so exhaaausted...
+# 11018-0002
+どうしてなの……？\nマリンはただ、麻雀がしたいだけなのに……。=Why...?\nAll Marine wants is to play mahjong...
+# 11018-0002
+どうして、こんなに、仕事があるんだよぉぉぉぉ！！\n仕事が終わらねえッ……麻雀できねえーーッ！！=Why do I have so much wooooork?!\nIt never ends... I can't play mahjong like this!!
+# 11018-0002
+いや、もちろん仕事があるのは嬉しいんだけどね？\n超絶ありがたいことではあるんだけどね？=I mean, of course I'm happy to have work, okay?\nI'm incredibly grateful for it, okay?
+# 11018-0002
+うう～、どうしよう～……。\nこのままじゃマリン優勝できないよぉ……ぐすんっ！=Ugh, what am I gonna do...?\nMarine can't win like this... Sniff!
+# 11018-0002
+もう限界までお仕事調整してもらってるしぃ……。\nこれ以上スケジュール空けられないのよね……。=They've already rearranged my work as much as possible...\nThere's no way to clear any more room in my schedule...
+# 11018-0002
+ん？　電話だ……誰からだろう。\nあ、ぺこらからだ！=Hm? My phone... Who could it be?\nOh, it's Pekora!
+# 11018-0002
+へっ……へぇ～っ、そうなんだぁ～……？=H-Huh... Is that so...?
+# 11018-0002
+はぁ！？　何それ！？　絶対イヤなんですけど！=Hah?! What the heck?! No way in hell!
+# 11018-0002
+上等だ……やってやるよ！\nそこまで言われて黙ってるほど落ちぶれちゃいねーわ！=Bring it on... I'll do it!\nI'm not so washed up that I'll take that lying down!
+# 11018-0002
+ぺこら、絶対負けねーからな！\n本番まで、首洗って待っとけ！！=Pekora, there is no way I'm losing to you!\nYou'd better be ready when tournament day comes!!
+# 11018-0002
+ふーっ、ふーっ……。\nなんだアイツ、いきなり電話してきたかと思えば……。=Huff, huff...\nWhat's with her, calling me out of nowhere just to pull that...?
+# 11018-0003
+勝った……やった、勝った！！\nマリン、優勝しちゃいました～っ！！=I won... I did it! I won!!\nMarine won the whole tournament!!
+# 11018-0003
+くっ……。\nまさかぺこーらが２位になるなんて……！=Ghh...\nI can't believe Pekora came in second...!
+# 11018-0003
+２人とも、よく頑張った！　お疲れ様ー！=You both did great! Nice work out there!
+# 11018-0003
+はぁ……これは完敗だわ。おめでとーマリン！\nそれで、願い事は何にするか決めたの？=Sigh... You got me good. Congrats, Marine!\nSo, have you decided what you're wishing for?
+# 11018-0003
+前に、１日下僕にするなんて、\n素敵な提案をしてくれた子がいてね～……♡=You see, a certain someone made the lovely suggestion\nthat the loser become a servant for a day...♡
+# 11018-0003
+うっ……！　ま、待て待て！\nあれはただの冗談だって！　本心じゃないから！=Urk...! W-Wait, hold on!\nThat was just a joke! I didn't mean it!
+# 11018-0003
+本心じゃないにしては、やけにノリノリだったけどねぇ？\nってことで、ぺこらを１日下僕にしちゃおっかな～♪=You sure sounded enthusiastic for someone who didn't mean it.\nSo maybe I'll make Pekora my servant for a day♪
+# 11018-0003
+あはははっ♪　悔しがってるねぇ～？\nなぁ、チャンスが欲しいか！？　ぺこらさんよぉ！=Ahahaha♪ Someone's looking bitter!\nWell, do you want another chance, Pekora?!
+# 11018-0003
+ふふ。正直言うとね……あの時のぺこらの電話がなければ、\nマリンはここまで来れなかった。=Hehe. To be honest... Marine never would've made it this far\nwithout that call from Pekora.
+# 11018-0003
+だからぺこらには、まあまあ感謝してるのよ。\nだからチャンスをあげる！=So I suppose I owe you a little gratitude.\nThat's why Captain's giving you another chance!
+# 11018-0003
+願い事の使い道を賭けて！\nマリンとぺこらで、エキシビション対局だァーーっ！！=We'll put Captain's wish on the line!\nMarine versus Pekora in an exhibition match!!
+# 11018-0003
+エキシビション対局ぅ～～っ！？\nいやでも、２人で麻雀はできないでしょ！=An exhibition maaatch?!\nWait, the two of us can't play mahjong by ourselves!
+# 11018-0003
+それはそうだね。ってなると……。\nちょっとそこで待ってな、呼んでくるから！=Good point. In that case...\nWait right there—Captain's going to round up some players!
+# 11018-0003
+さあ、みなさんお待ちかね！\n３期生４人のエキシビション対局、スタートですよ～っ！=All right, the moment you've all been waiting for!\nThe four-member Gen 3 exhibition match begins now!
+# 11018-0003
+私たちも入っていいの！？\nそんなに麻雀強くないんだけど……！=We can join too?!\nWe're not exactly great at mahjong...!
+# 11018-0003
+でも楽しそうだね！\n３人とも、対戦よろしく～♪=But it sounds like fun!\nLet's have a good match, everyone♪
+# 11018-0003
+大会が終わった後も、ここまで盛り上げるなんて……。\nさすがはマリンだね……！=Getting everyone this fired up even after the tournament...\nThat's Marine for you...!
+# 11018-0003
+よっしゃ、やってやるわ～っ！\nぺこらにチャンスくれたこと、後悔しても知らないからね！=All right, let's do this!\nDon't come crying when you regret giving Pekora another chance!
+# 11018-0010
+今日は、いつも頑張ってくれてるキミに\nマリンのこの熱い気持ちを伝えたくて、呼んじゃいました♡=Captain called you here today because she wanted to share\nher burning feelings with her hardworking supporter♡
+# 11018-0010
+チッチッチ……。\nたまにはこうして日頃の感謝を伝えることも大事でしょ？=Tut, tut, tut...\nIt's important to show you how much I appreciate you once in a while, right?
+# 11018-0010
+あははっ！　そんな怒んないでくださいよ～。\n気持ちを伝えたいってのは本当なんだから！=Ahaha! Come on, don't be mad~\nI really did want to tell you how I feel!
+# 11018-0010
+健やかなる時も、ゴリゴリに病める時も。\nいつもマリンのそばにいてくれてありがとう♡=In sickness and in health—even when that sickness hits like a truck—\nthank you for always staying by Marine's side♡
+# 11018-0010
+だからこれからも、一生マリンのそばにいてね？\nふふっ。や・く・そ・く♡=So you'll stay by Marine's side for the rest of your life, okay?\nHehe. You. Pro. Mise. Me♡
+# 11018-0101
+ねえねえ、ちょっといいかな？\n明日の予定なんだけど、撮影の仕事が入っててさ。=Hey, got a minute?\nAbout tomorrow—Captain has a photo shoot scheduled.
+# 11018-0101
+それ終わったら麻雀の練習しようと思ってるんだー。\nキミにも付き合ってもらってもいい？=I was thinking of practicing mahjong once it's over.\nWould you keep me company?
+# 11018-0101
+ほんと？　ありがとー！\nじゃあ明日、お仕事終わったら連絡するね！=Really? Thanks!\nThen I'll call you as soon as I'm done tomorrow!
+# 11018-0101
+……おっ？　その顔……はは～ん♪\nもしかして、マリンの撮影、気になるのかな～？=...Oh? That look on your face... Aha♪\nCould it be you're curious about Marine's photo shoot?
+# 11018-0101
+あはは、慌てちゃって～♡\nいいよ？　興味あるんでしょ、見に来なよ♪=Ahaha, look at you getting all flustered♡\nIt's fine. You're curious, aren't you? Come watch♪
+# 11018-0101
+って言っても普通の撮影だけどね？\nでもキミが来るんだったら……ふふふ♡=It's just a normal photo shoot, mind you.\nBut if you're going to be there... Hehehe♡
+# 11018-0101
+んーん、なんでもない！\nあとで場所と時間、メッセージで送るねー！=Oh, it's nothing!\nI'll message you the time and place later!
+# --- END REVIEWED RUNTIME STORY COMPOSITES ---

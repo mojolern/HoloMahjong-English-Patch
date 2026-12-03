@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.6.5",
-  "generated_utc": "2026-12-02T09:55:53.9733053Z",
+  "version": "1.6.6",
+  "generated_utc": "2026-12-03T03:34:13.0070465Z",
   "files": [
     {
       "path": "BepInEx/patchers/HoloMahjong.AutoUpdater.dll",
@@ -35,8 +35,8 @@
     },
     {
       "path": "BepInEx/Translation/en/Text/HoloMahjongManualTranslations.txt",
-      "size": 832918,
-      "sha256": "ccbe350f3bc0805a454d6ab909e8e24f86e54c8479b6be9e4e870ad1b475cd76",
+      "size": 870950,
+      "sha256": "1178de44655aa1a46dbe6de51981f28f7bf7390b2a2d951819611ecad61a974d",
       "url": "https://raw.githubusercontent.com/mojolern/HoloMahjong-English-Patch/main/update/payload/BepInEx/Translation/en/Text/HoloMahjongManualTranslations.txt"
     }
   ]
